@@ -1,0 +1,11 @@
+{
+  "path": "zambia/national/caselaw",
+  "name": "Zambia: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "zm/national/caselaw",
+  "coverage": "424 decisions of the Supreme Court, Constitutional Court, Court of Appeal, High Court and Subordinate Courts of Zambia as the Judiciary of Zambia publishes them, one file and one commit each, dated the day of delivery",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

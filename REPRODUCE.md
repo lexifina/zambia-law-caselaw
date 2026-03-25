@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's zmcaselaw scripts: fetch.py lists the Judiciary of Zambia's decision posts through its WordPress REST API (categories Supreme Court, Constitutional Court, Court of Appeal, High Court and Subordinate Court decisions), downloads each linked PDF at a paced rate (the media-library copy or an Internet Archive copy where the old link is gone) and keeps its text layer (pdftotext; the PDF is not kept); build.py writes one file and one commit per decision in date order and leaves out protected matters and decisions carrying the Council of Law Reporting's notice. To check a decision, open the page in its `url`.

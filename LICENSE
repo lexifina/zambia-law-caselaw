@@ -1,0 +1,7 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of Zambia, taken from the Judiciary of Zambia's website, https://judiciaryzambia.com (each file and commit names its page under `url`/`Source:` and the PDF under `pdf`/`Document:`; a few PDFs no longer online were read from Internet Archive copies, named under `archived_copy`). The Judiciary publishes them for anyone to read free of charge and states no reuse licence for them; its robots.txt allows all readers.
+
+Decisions carrying the Council of Law Reporting's notice (copyright in the Council, no reproduction without its prior written permission) are not included.
+
+Lexifina publishes the decisions unchanged, for free, non-commercial public access, with the source named, and leaves out protected matters (see README). Read the original for anything that matters. Anyone affected by a decision here, or the Judiciary, can ask for it to be removed by opening an issue.
