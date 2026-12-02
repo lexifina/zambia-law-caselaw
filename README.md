@@ -1,4 +1,4 @@
-# Zambia: case law (private)
+# Zambia: case law
 
 Decisions of the courts of Zambia as the Judiciary of Zambia publishes them (<https://judiciaryzambia.com>), one Markdown file per decision under `<court>/<year>/`, one commit per decision dated noon Africa/Lusaka on the day it was delivered.
 
